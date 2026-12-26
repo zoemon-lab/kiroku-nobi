@@ -1,0 +1,27 @@
+{
+  "name": "キロクノビ｜個人記録の伸びをグラフに",
+  "short_name": "キロクノビ",
+  "description": "種目：名前・単位（タイム／m／cm／回／点）・よい向き（小さいほど・大きいほど）・大会の参加標準記録。選手：名前・学年・性別（名簿の貼り付け可）。記録：日付・選手・種目・記録（12.34、4:35.2 のようにそのまま）・大会名／練習・風・",
+  "id": "/kiroku-nobi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#2563eb",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
